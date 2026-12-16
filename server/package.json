@@ -1,0 +1,33 @@
+{
+  "name": "nyayasetu-server",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Backend API for NyayaSetu Legal Rights Assistant",
+  "main": "server.js",
+  "scripts": {
+    "dev": "node --watch src/index.js",
+    "start": "node server.js",
+    "seed": "node src/scripts/seedKnowledgeBase.js"
+  },
+  "dependencies": {
+    "@langchain/core": "^0.3.42",
+    "@langchain/google-genai": "^0.2.4",
+    "@langchain/mongodb": "^0.1.0",
+    "@langchain/openai": "^0.5.0",
+    "bcrypt": "^5.1.1",
+    "cors": "^2.8.5",
+    "docx": "^9.3.0",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "express-rate-limit": "^7.5.0",
+    "helmet": "^8.1.0",
+    "jsonwebtoken": "^9.0.2",
+    "langchain": "^0.3.19",
+    "mammoth": "^1.9.0",
+    "mongodb": "^6.15.0",
+    "mongoose": "^8.12.1",
+    "multer": "^1.4.5-lts.2",
+    "pdf-parse": "^1.1.1",
+    "pdfkit": "^0.16.0"
+  }
+}
