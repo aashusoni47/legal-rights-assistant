@@ -17,7 +17,7 @@
 
 ## Team Members
 
-- **Name:** `<Your Name>` — **Roll / Reg. No.:** `<Your ID>` *(Add teammates if applicable)*
+- **Name:** `Aashutsoh Soni` — **Roll / Reg. No.:** `RU-25-10018` *(Add teammates if applicable)*
 
 ---
 
